@@ -1,0 +1,9 @@
+/paths.json
+/build/
+/backups/
+/evidence/
+*.log
+*.dll
+*.zip
+*.exe
+__pycache__/

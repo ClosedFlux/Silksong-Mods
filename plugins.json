@@ -1,0 +1,17 @@
+{
+  "AirChain": {
+    "dll": "plugins/Local-AirChain/AirChain.dll"
+  },
+  "FaceAssist": {
+    "dll": "plugins/Local-FaceAssist/FaceAssist.dll"
+  },
+  "ConfigZh": {
+    "dll": "plugins/Local-ConfigZh/ConfigZh.dll"
+  },
+  "KeepMoney": {
+    "dll": "plugins/Local-KeepMoney/KeepMoney.dll"
+  },
+  "RosaryMagnet": {
+    "dll": "plugins/Local-RosaryMagnet/RosaryMagnet.dll"
+  }
+}

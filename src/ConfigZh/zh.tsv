@@ -1,0 +1,360 @@
+Framework	框架
+EnablePatchShield	启用补丁保护
+If true, configures Harmony in such a way that prevents patching critical / sensitive code. Some plugins will refuse to load if this is disabled.	启用补丁保护
+EnableObfuscationCheck	检查程序集混淆
+If true, the Mono runtime will refuse to load assemblies that have been obfuscated. Some plugins (notably VRCMG plugins) will refuse to load if this is disabled.	检查程序集混淆
+EnableCompatibilityLayers	启用兼容层
+If true, MelonLoader will load compatibility layer modules so it can load other modloader plugins (such as IPA and MDML), and other misc. integrations.\nIs required to remain true, as disabling this seems to break regular plugin loading.	启用兼容层
+EnableBHapticsIntegration	启用触觉反馈
+If true, MelonLoader will load its BHaptics library module.	启用触觉反馈
+EnableAssemblyGeneration	生成程序集
+If true, MelonLoader will generate it's own set of unhollowed assemblies alongside BepInEx.	生成程序集
+EnableFixes	启用兼容修复
+If true, MelonLoader's Unity fixes will be applied. Untested and could possibly cause issues with BepInEx code.	启用兼容修复
+LaunchArguments	启动参数
+DebugMode	调试模式
+Launches MelonLoader in debug mode, i.e. makes everything more verbose	调试模式
+LoadMode_Plugins	插件加载模式
+Sets the loading mode for plugins.\nNORMAL: Does not load plugins ending with .dev.dll\nDEV: Only loads plugins ending with .dev.dll\nBOTH: Loads all .dll files	插件加载模式
+LoadMode_Mods	模组加载模式
+Sets the loading mode for mods.\nNORMAL: Does not load mods ending with .dev.dll\nDEV: Only loads mods ending with .dev.dll\nBOTH: Loads all .dll files	模组加载模式
+QuitFix	退出修复
+Ensures that if a mod / plugin / MelonLoader itself requests the game to close, the game's process will be forcefully terminated if it does not close	退出修复
+ShowStartScreen	显示启动画面
+Enables the MelonLoader loading screen on game boot.	显示启动画面
+Filtering	筛选
+Show advanced	显示高级选项
+Show keybinds	显示快捷键
+Show settings	显示普通设置
+General	通用
+Show config manager	打开模组设置
+The shortcut used to toggle the config manager window on and off.\nThe key can be overridden by a game-specific plugin if necessary, in that case this setting is ignored.	打开模组设置
+Hide single sections	隐藏单个分组标题
+Show section title for plugins with only one section	隐藏单个分组标题
+Plugin collapsed default	默认折叠插件
+If set to true plugins will be collapsed when opening the configuration manager window	默认折叠插件
+1.Core	基础选项
+Is Minimap Active	启用小地图
+Minimap UI active state	启用小地图
+Always Visible	始终显示
+Always show timer even on the Main Menu	始终显示
+Enable Custom Markers	显示自定义标记
+Enable Custom Markers (Map Pins placed by the player)	显示自定义标记
+Enable Cocoon Compass	启用虫茧指引
+Enable Cocoon Compass (Points to the player's last death position)	启用虫茧指引
+Area Name Color	区域名称颜色
+Area Name Default Color	区域名称默认颜色
+Area Name Font	区域名称字体
+Minimap Font Size	小地图字号
+Area Name Font Size	小地图字号
+Area Name Offset	区域名称位置
+Area Name X Offset	名称水平偏移
+Area Name Y Offset	名称垂直偏移
+Cocoon Compass	虫茧指引
+Cocoon Compass X Offset	指引水平偏移
+Cocoon Compass X	指引水平偏移
+Cocoon Compass Y Offset	指引垂直偏移
+Cocoon Compass Scale	指引大小
+Cocoon Compass Opacity	指引不透明度
+Debug	调试
+Debug Show Pos	显示坐标
+Show player position coords (Square map only)	显示坐标
+Key Bindings	按键设置
+Reload Config Button	重新加载配置
+Button to reload config file from disk	重新加载配置
+Toggle Minimap Button	显示或隐藏小地图
+Button to toggle the Minimap UI visibility	显示或隐藏小地图
+Zoom In Button	放大键
+Minimap zoom in button	放大键
+Zoom Out Button	缩小键
+Minimap zoom out button	缩小键
+Minimap	小地图
+Minimap Show Background	显示背景
+Show Minimap Background	显示背景
+Minimap Color	小地图配色
+Minimap Outline Color	边框颜色
+Minimap Background Color	背景颜色
+Minimap Font	小地图字体
+Use Fallback Font	使用备用字体
+Use fallback font (Arial)	使用备用字体
+Minimap Opacity	小地图不透明度
+Minimap Position	小地图位置
+Minimap X Position	水平位置
+Minimap Y Position	垂直位置
+Minimap Scale	小地图大小
+Style	样式
+Minimap Use Outline	显示边框
+Show minimap outline	显示边框
+Minimap Shape	小地图形状
+Choose minimap shape	小地图形状
+Minimap Outline Type	边框线型
+Choose minimap outline type	边框线型
+Minimap Frame Type	外框样式
+Choose minimap frame type (Square map only)	外框样式
+Zooming	缩放
+Minimap Zoom	地图缩放比例
+Zoom Speed	缩放速度
+Minimap Zoom Speed	缩放速度
+Enabled	启用
+Attract loose rosaries without equipping Magnetite Brooch.	无需装备磁石胸针即可吸附掉落的念珠。
+RequireBenchForTeleport	仅在长椅处允许传送
+Only allow teleporting on benches	仅在长椅处允许传送
+RequireSafeAreasForTeleport	仅在安全区域允许传送
+Only allow teleporting in safe areas	仅在安全区域允许传送
+ResetSceneMusicOnTeleport	传送后重置场景音乐
+Reset scene music on teleport	传送后重置场景音乐
+Settings	设置
+Requires Compass Purchased	需要先购买指南针
+Do you need to purchase the compass?	关闭后，无需购买指南针即可显示位置。
+Requires Compass Equipped	需要装备指南针
+Do you need to equip the compass?	关闭后，无需装备指南针即可显示位置。
+Compass Price	指南针价格
+How much does the compass cost?	指南针价格
+Cheats	念珠保护
+OnDeathCocoonMultiplier	再次死亡后念珠保留比例
+What percentage of rosaries should be kept in the cocoon each time you die. For instance, if this is set to 0.75 and the cocoon from your previous death(s) has 1000 rosaries, then if you die another time, the cocoon will have 750 rosaries + whatever you were holding	再次死亡时，旧虫茧按此比例保留念珠。设为 1 可全部保留。
+CocoonShouldStayInPlace	虫茧保留在原处
+If set to true, the cocoon will stay in the same place until it's collected, no matter how many times you die. If false, the cocoon moves to your last death location each time you die.	开启后虫茧保留在原处。关闭后移到最近一次死亡的位置。
+_CategoryOrder	分组顺序
+1_General	1 通用
+2_Visual	2 视觉
+3_Controls	3 操作
+4_Gameplay	4 玩法
+5_Colors	5 颜色
+6_Debug	6 调试
+Colors	颜色
+Primary	左右方向颜色
+Color for primary attack zones (left/right). Note: The alpha (A) value is ignored.	左右方向颜色
+Secondary	下方颜色
+Color for down attack zones (downspike). Note: The alpha (A) value is ignored.	下方颜色
+Tertiary	上方颜色
+Color for up attack zones. Note: The alpha (A) value is ignored.	上方颜色
+Color Preset	配色预设
+Quick color preset selection. Some presets may be hidden until unlocked through gameplay.	配色预设
+Controls	操作
+ToggleKey	开关键
+Key to toggle the input guide on/off	开关键
+AlternateToggleKey	备用开关键
+Secondary toggle key (default: L3/Left Stick Click)	备用开关键
+DeveloperMode	开发者模式
+Enable developer debug tools (F9, F11, F12, logging). Hidden feature for development.	开发者模式
+VerboseLogging	详细日志
+Enable detailed attack detection logging. Creates large log files. Use F11 debug overlay for temporary verbose logging instead.	详细日志
+Gameplay	玩法
+InputHoldDuration	输入保留时间
+Keep indicator visible for this many seconds after input stops	输入保留时间
+Language	界面语言
+Visual	视觉
+ShowInputGuide	显示方向指示
+Show the input guide halo around Hornet	显示方向指示
+HaloRadius	光环半径
+Radius of the halo around Hornet	光环半径
+ActiveZoneOpacity	激活区域不透明度
+Opacity when zone is active (default 0.6)	激活区域不透明度
+InactiveZoneOpacity	未激活区域不透明度
+Opacity when zone is inactive (default 0.2)	未激活区域不透明度
+IndicatorStartOffset	指示箭头起点
+How far from center the indicator arrow starts (0=center, 1=edge)	指示箭头起点
+AdaptiveHaloRadius	自适应光环半径
+Automatically adjust halo radius based on equipped crest and Longclaw tool to match attack range visually. Updates when changing equipment at a bench.	自适应光环半径
+AttackEffects	攻击特效
+Enable attack flash and pulse effects	攻击特效
+ShowFacingZone	显示面朝方向
+Always highlight horizontal zone based on facing direction (even without input)	显示面朝方向
+AttackPersistTime	攻击高亮持续时间
+How long (seconds) to keep attack zone highlighted after fill animation completes	攻击高亮持续时间
+BossHealthBar	首领血条
+HealthThreshold	首领血量判定阈值
+FillColor	填充颜色
+BackgroundColor	背景颜色
+Width	宽度
+Height	高度
+BottomPosition	底部位置
+NameColor	名称颜色
+ShowNumbers	显示数值
+NumbersColor	数值颜色
+BossMaxHealth	首领最大生命值
+FillMarginTop	填充上边距
+FillMarginBottom	填充下边距
+FillMarginLeft	填充左边距
+FillMarginRight	填充右边距
+Shape	形状
+CornerRadius	圆角半径
+CustomTexture	自定义贴图
+ScaleMode	缩放方式
+TrimTransparentMargins	裁去透明边缘
+EnemyBackgroundEnabled	显示敌人血条背景
+BossBackgroundEnabled	显示首领血条背景
+DamageText	伤害数字
+Duration	显示时间
+FontSize	字号
+DamageColor	伤害颜色
+UseSign	显示正负号
+Display	显示
+ShowEnemyHealthBar	显示敌人血条
+ShowBossHealthBar	显示首领血条
+ShowDamageText	显示伤害数字
+ConfigGUI_Hotkey	血条设置快捷键
+HealthBar	敌人血条
+NumbersFontSize	数值字号
+HideDelay	隐藏延迟
+NumbersVerticalOffset	数值垂直偏移
+NumbersInsideBar	数值显示在血条内
+NumbersAutoWhiteOnLowHealth	低血量时数字变白
+Show Room Borders	显示房间边界
+Outline each room on the map and label it with its scene name.	显示房间边界
+Map	地图
+Unlock entire map	解锁完整地图
+Open and pan the whole map even in zones you haven't acquired it for.	解锁完整地图
+Show full map in quickmap	快捷地图显示全图
+Show the entire map instead of the current area in quickmap	快捷地图显示全图
+Instant map open	立即打开地图
+Open the quick map instantly instead of waiting for the open animation.	立即打开地图
+Always show compass	始终显示指南针
+Always show your position on the map, as if the Compass tool were equipped.	始终显示指南针
+Teleport	传送
+Enable teleport	允许右键传送
+Right-click a room on the map to warp to the the nearest safe spot (hold Shift exact spot.)	右键点击房间可传送至附近的安全位置。按住 Shift 可传送至指定位置。
+Show respawn points	显示安全落点
+When hovering a room on the map, mark its safe respawn points (transition / hazard-respawn spots).	显示安全落点
+Bellway Modules	钟道交通
+Faster Bellway Travel Animation	加快钟道动画
+Speeds up arrival and departure animations for Bellway travel.	加快钟道动画
+Faster Bellway Purchase	加快车站购买
+Speeds up the animation when buying Bellway stations and calls Bell Beast afterwards.	加快车站购买
+Bell Beast Always Awake	钟道兽保持清醒
+Keeps Bell Beast always awake.	钟道兽保持清醒
+Bell Beast Always Ready	钟道兽随时待命
+Makes Bell Beast always ready at your location.	钟道兽随时待命
+Bell Beast Fling Control	控制下车方向
+Control the direction you're flung when your ride ends.	控制下车方向
+Faster Beastling Call	加快呼唤幼兽
+Speeds up Beastling call performance and travel.	加快呼唤幼兽
+Cutscene Modules	剧情动画
+Skip Cutscenes	跳过剧情动画
+Skips cutscenes.	跳过剧情动画
+Skip Ability Cutscenes	跳过获得能力动画
+Skips ability pickup cutscenes.	跳过获得能力动画
+Skip Dream Cutscenes	跳过梦境动画
+Skips dream cutscenes (Needolin & First Sinner).	跳过梦境动画
+Fully Skip Dream Scenes	完全跳过梦境
+Skips dream scenes entirely.	完全跳过梦境
+Skip Tool Pickup Tutorial	跳过工具教程
+Skips the first tool pickup tutorial.	跳过工具教程
+Skip Weakness	跳过虚弱场景
+Removes weakness scenes.	跳过虚弱场景
+Fast Modules	操作加速
+Instant Levers	拉杆立即生效
+Removes the delay when hitting a lever.	拉杆立即生效
+Instant Text	文字立即显示
+Makes text reveal speed instant.	文字立即显示
+Lift Speed	升降梯速度
+Adjusts lift speed.	升降梯速度
+Fast Menu	加快菜单
+Removes the menu fade delay.	加快菜单
+Intro Modules	登场动画
+Caretaker	看护者
+Seamstress	裁缝
+Shakra	夏克拉
+Lace Act 2 Entrance	第二幕蕾丝登场
+Captain Blueblood	蓝血船长
+Cogwork Statues Mode	机枢舞者模式
+Vaultkeeper Cardinius	宝库守卫卡迪纽斯
+Melody Obtain	获得旋律
+NPC Modules	角色互动
+Faster Boss Start	加快首领战开场
+Removes first-time events for bosses.	加快首领战开场
+Old Patch Modules	旧版机制
+Drifters Cloak Override	漂泊者披风滑翔控制
+Re-adds float override input (Down + Jump).	漂泊者披风滑翔控制
+Cloakless Clawline	无披风获取爪线
+Makes Clawline obtainable without the Drifter's Cloak.	无披风获取爪线
+Beast Boosts	兽之纹章额外高度
+Makes it so the Beast's Crest Needle Art occasionally grants extra height.	兽之纹章额外高度
+Bind Dash Refresh	编织后刷新冲刺
+Adds the bind dash refresh speedtech.	编织后刷新冲刺
+Old Mist	旧版迷雾
+Enables room juggling in the Mist.	旧版迷雾
+Lever Skips	隔墙触发拉杆
+Allows certain levers to be hit through walls.	隔墙触发拉杆
+Old Scuttlebrace	旧版攀墙
+Allows Scuttlebrace wall-jumping off unclingable walls.	旧版攀墙
+Trobbio Skip	跳过特罗比奥
+Allows the slide platforms in Whispering Vaults to be hit with tools.	跳过特罗比奥
+Faydown Cloak Without Needolin	无针琴获取飞羽披风
+Allows getting the Faydown Cloak without the Needolin.	无针琴获取飞羽披风
+Old Putrified Ducts Planks	旧版腐化管道木板
+Allows certain tools to break the planks between Bilewater and Putrified Ducts.	旧版腐化管道木板
+Pogo Modules	下劈弹跳
+Pinpogo	飞针弹跳
+Old Delvers Drill & Snare Setter	旧版钻头与捕网
+Seaswimmer Modules	海上交通
+Hero Spawn Mode	角色出现位置
+Faster Animations	加快动画
+Speeds up arrival and departure animations.	加快动画
+Tracker Modules	收集追踪
+Count Fleas	统计获救跳蚤
+Counts saved fleas.	统计获救跳蚤
+Ventrica Modules	通风管道
+Faster Ventrica Travel Animation	加快通风管道移动
+Speeds up arrival and departure animations for Ventrica travel.	加快通风管道移动
+Faster Ventrica Purchase	加快通风管道购买
+Speeds up the animation when buying Ventrica stations.	加快通风管道购买
+Plugin / mod settings	模组设置
+Plugins with no options available: 	无可调选项的模组：
+Normal settings	普通设置
+Keyboard shortcuts	快捷键
+Advanced settings	高级设置
+Debug info	调试信息
+Open Log	打开日志
+Close	关闭
+Search: 	搜索：
+Clear	清空
+Collapse All	全部折叠
+Expand All	全部展开
+Reset	重置
+Disabled	关闭
+Press any key	请按键
+Cancel	取消
+Set...	设置…
+Set the key by pressing any key on your keyboard.	按下要绑定的按键。
+Press any key combination	请按组合键
+Hex	色值
+Configuration Manager	模组设置管理器
+SkongMinimap	常驻小地图
+Silksong True Aim	方向瞄准提示
+FreeCompass	免费指南针
+Rosary Magnet	念珠吸附
+BonfireTeleport	长椅传送
+MapWarp	地图传送
+Rosaries Never Permanently Lost	念珠防丢失
+Healthbar&DamageShow	血条与伤害显示
+KeepRosariesAndShellShardsSafe	念珠与碎片防尖刺
+AutoLoot	自动拾取
+QoL	游戏便利设置
+ModMenu	模组菜单
+Square	方形
+Circle	圆形
+Line	实线
+Dotted	虚线
+Default	默认
+Default4x	默认四倍
+Variant	变体
+Variant4x	变体四倍
+None	无
+Vanilla	原版
+SlightlyFaster	稍快
+Faster	更快
+Fast	快速
+VeryFast	非常快
+Skip	跳过
+Outside	外部
+Inside	内部
+Both	两者
+LiftUnlocked	升降梯已解锁
+QuestUnlocked	任务已解锁
+SimplifiedChinese	简体中文
+English	英语
+Tip: You can drag this window to move it. It will stay open while you interact with the game.	拖动窗口即可移动。操作游戏时，窗口会保持打开。
+Tip: Click plugin names to expand. Click setting and group names to see their descriptions.	点击模组名称展开，点击设置项或分组名称查看说明。
+!Allow plugin to run on every frame	允许插件每帧运行

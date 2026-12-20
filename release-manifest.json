@@ -1,0 +1,40 @@
+{
+  "FaceAssist": {
+    "version": "3.25.0",
+    "sea_source": "src/Shared/Seafarer.cs",
+    "sea_sha256": "557a5441f0f227ec8d79fe859ccfb4e0d01a8c34b3e5f182a646c69a5693e13b",
+    "dll": "plugins/Local-FaceAssist/FaceAssist.dll",
+    "sha256": "d59fe1c61a88574e19cfb1d9c56d1aaa441be9e5865b74ac545b868d62420822",
+    "source": "src\\FaceAssist\\FaceAssist.cs",
+    "source_sha256": "144707e2b481d66ab4e17de57cf43b81ef611442bbadc48ab9cc7cb12b87712e",
+    "shared_source": "src/Shared/Reaper.cs",
+    "shared_sha256": "404f009aa8e9394823f13347db4db9f681a1e3574745f65e006a15935cec01fb",
+    "wanderer_source": "src/Shared/Wanderer.cs",
+    "wanderer_sha256": "2acc033256781cb405bd5bbcbefed56a2d0e727e04b123c2c0ca3738b77ed37e",
+    "slab_source": "src/Shared/SlabTargets.cs",
+    "slab_sha256": "845bbc10b58efd778191e9ffadce5a1e78170acaef6afa0b1f0f0cdce44d4f97",
+    "reach_source": "src/Shared/CrestReach.cs",
+    "reach_sha256": "0f7fffaead4c2257a5abd13f8e5834c30a38a6ac68444f1da5a0533ee6b3297d",
+    "pace_source": "src/Shared/AutoPace.cs",
+    "pace_sha256": "09d6aab5c0d92f601cfe5d6d76890bd19723170cd66248bad1daecc3ea850b61"
+  },
+  "AirChain": {
+    "version": "1.21.0",
+    "sea_source": "src/Shared/Seafarer.cs",
+    "sea_sha256": "557a5441f0f227ec8d79fe859ccfb4e0d01a8c34b3e5f182a646c69a5693e13b",
+    "dll": "plugins/Local-AirChain/AirChain.dll",
+    "sha256": "61b990b876337dc2efdba3e2bff7c850a19ef78841f47dd7e4bf9d75afda4d3a",
+    "source": "src\\AirChain\\AirChain.cs",
+    "source_sha256": "25b74242285cfa874b2dd489ba09f77ec941abb46445283b1813bff94a92a3b1",
+    "shared_source": "src/Shared/Reaper.cs",
+    "shared_sha256": "404f009aa8e9394823f13347db4db9f681a1e3574745f65e006a15935cec01fb",
+    "wanderer_source": "src/Shared/Wanderer.cs",
+    "wanderer_sha256": "2acc033256781cb405bd5bbcbefed56a2d0e727e04b123c2c0ca3738b77ed37e",
+    "slab_source": "src/Shared/SlabTargets.cs",
+    "slab_sha256": "845bbc10b58efd778191e9ffadce5a1e78170acaef6afa0b1f0f0cdce44d4f97",
+    "reach_source": "src/Shared/CrestReach.cs",
+    "reach_sha256": "0f7fffaead4c2257a5abd13f8e5834c30a38a6ac68444f1da5a0533ee6b3297d",
+    "pace_source": "src/Shared/AutoPace.cs",
+    "pace_sha256": "09d6aab5c0d92f601cfe5d6d76890bd19723170cd66248bad1daecc3ea850b61"
+  }
+}
